@@ -1,5 +1,7 @@
 **Connecting gamers both near and far.**
 
+Proposal by David Gaag
+
 ## Background
 This summer, I was excited when I finally finished building my first PC. However, it wasn't long before I realized that I don't have many gamer friends, let alone PC player friends. Thus, my idea for Squad Up was born.
 
