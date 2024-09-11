@@ -23,4 +23,6 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
 1   | [[Frasgird]]                                      | 0
-2   | [[Squad Up]]                                      | 1
+2   | [[PhoneWall]]                                     | 1
+3   | [[Spoons]]                                        | 1
+4   | [[Squad Up]]                                      | 1
