@@ -38,3 +38,8 @@ NOTE: tentative, could potentially just connect users via Discord, etc. instead 
 - Create a group and invite other users to join
     - Separate chat/voice channels within group for various games played by a group of friends
     - "When is good" calendar/schedule to find a time when the whole squad can hop on
+
+## Similar existing sites
+Hard to get a vibe on how active the userbase is for these without personally signing up. I hadn't previously heard of them, but I also hadn't been looking, either. For now, Squad Up's purpose is entirely for coursework, but I would potentially be interested in future development if others think this is a desired and profitable product with a competitive edge.
+- https://gametree.me/
+- https://gamerlinkapp.com/
