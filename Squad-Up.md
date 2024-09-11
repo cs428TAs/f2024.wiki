@@ -32,6 +32,7 @@ Below is a non-exhaustive list of potential features for the site.
     - Search with filters
     - Suggestions based on games, rank, mutual friends, age, etc.
 - Connect to your Instagram, Facebook, phone contacts, etc. to find friends on Squad Up
+- Organize and advertise local tournaments, meet-ups, etc.
 
 ### Communication 
 NOTE: tentative, could potentially just connect users via Discord, etc. instead of competing
