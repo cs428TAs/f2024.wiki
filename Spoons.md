@@ -1,0 +1,2 @@
+# Pitch
+The goal of this project is to create the game "spoons" on one's mobile device. To play, each player pulls out their device and connects to a room. The players sit in a circle and input their locations in the app (similar to Family Style Co-Op Kitchen). The player's hand, the current card, and a set of spoons are all displayed on each user's screen. Play then proceeds normally according to the rules of [spoons](https://bicyclecards.com/how-to-play/spoons).
