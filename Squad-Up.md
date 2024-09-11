@@ -15,11 +15,12 @@ Below is a non-exhaustive list of potential features for the site.
 - Profile/link Privacy
 - Preferred and owned consoles (PC, Xbox, Playstation, Switch, etc.)
     - Link to relevant profiles (e.g. Steam account, Xbox account)
-- Playing now
-- Open to playing
-- Have played
-- Owned games (perhaps integrated with Steam, etc.)
-- Personalized notes for each game (e.g. for Minecraft: "Interested modded or vanilla survival. Willing to split server costs")
+- Games
+    - Playing now
+    - Open to playing
+    - Have played
+    - Owned games (perhaps integrated with Steam, etc.)
+- Personalized notes for each game (e.g. for Minecraft: "Interested in modded or vanilla survival. Willing to split server costs")
 - Set age group
 - Display rank in applicable games
 
