@@ -6,11 +6,16 @@ The goal of this project is to create the game "spoons" on a set of mobile devic
 ## Possible Architectures
 
 ### Web-based
+
 A similar setup flow to Kahoot.
 
 #### Components
+
 * Server - session/game manager
 * Client web app
 
 ### BLE/WiFi App
+
+#### Components
+
 * Unified app (possibly multi-platform), clients connect via local discovery; no server per se.
