@@ -1,3 +1,5 @@
+Proposal by Alden Howard (ach222@byu.edu)
+
 ## Pitch
 At BYU residences, very few people have large screens to watch media on. However, almost almost everyone has a phone or a tablet. What if these devices could be pooled to create a large screen. This would not be ideal for real-time content, but would work great as a video player. One device would act as the host and share the video and coordinate (arrange, etc.) the other devices during setup. The other devices would be arranged in a grid and regions of the video would be played on each device so as to form a larger screen.
 
