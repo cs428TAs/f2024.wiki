@@ -11,4 +11,4 @@ A similar setup flow to Kahoot.
 * Client web app
 
 ### BLE/WiFi App
-* App (multi-platform?)
+* Unified app (possibly multi-platform), clients connect via local discovery; no server per se.
