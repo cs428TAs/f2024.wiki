@@ -6,6 +6,12 @@ At BYU residences, very few people have large screens to watch media on. However
 ## Mock
 ![PhoneWall](https://github.com/user-attachments/assets/aba112e2-f6ef-41eb-8cd7-1395d013eeed)
 
+## Features
+* Device group / session creation.
+* Physical device arrangement mapping.
+* Video source selection.
+* Video playback management.
+
 ## Components
 * A server to serve video and coordinate clients.
 * A website or app to arrange clients.
