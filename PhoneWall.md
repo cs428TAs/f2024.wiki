@@ -6,7 +6,7 @@ At BYU residences, very few people have large screens to watch media on. However
 
 ## Components
 * A server to serve video and coordinate clients.
-* A UI to arrange clients.
+* A website or app to arrange clients.
   * In the future (post-MVP) this could be done using a camera and computer vision
 * A client website or app to run on each device and display the video.
 
