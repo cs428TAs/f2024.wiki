@@ -6,7 +6,9 @@ The goal of this project is to create the game "spoons" on a set of mobile devic
 ## Features
 * Anonymous game creation (user sets username each time).
 * Standard spoons gameplay.
+  * Card passing via swipe or tap.
 * Multiple rounds and player elimination.
+* Announcement of winner.
 
 ## Possible Architectures
 
