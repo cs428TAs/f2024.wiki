@@ -27,3 +27,4 @@ After the deadline for proposals are in, students will put their names on lists 
 3   | [[Spoons]]                                        | 1
 4   | [[Inventrack]]                                    | 1
 5   | [[Squad Up]]                                      | 1
+6   | [[Wahoo]]                                         | 1
