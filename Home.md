@@ -28,3 +28,4 @@ After the deadline for proposals are in, students will put their names on lists 
 4   | [[Inventrack]]                                    | 1
 5   | [[Squad Up]]                                      | 1
 6   | [[Wahoo]]                                         | 1
+7   | [[API Hub]]                                       | 1
