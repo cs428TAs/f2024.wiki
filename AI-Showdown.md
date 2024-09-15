@@ -19,7 +19,6 @@ Have you ever created an AI that can play tic-tac-to, reversi, chess, or go and 
 * A rest API
   * EC2 Instance for maintaining different games and games states as well as respond to different AIs
 * Website
-  * Uses the EC2 Instance to show a game that is currently running
-* Database
   * Uses simple react app to show game
+* Database
   * MySQL Probably
