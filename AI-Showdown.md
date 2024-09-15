@@ -21,5 +21,5 @@ Have you ever created an AI that can play tic-tac-to, reversi, chess, or go and 
 * Website
   * Uses the EC2 Instance to show a game that is currently running
 * Database
-  * Probably hosed in EC2 instance for bugged restrictions
+  * Uses simple react app to show game
   * MySQL Probably or Neo4j if we want to suffer
