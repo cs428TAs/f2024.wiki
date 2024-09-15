@@ -1,5 +1,4 @@
-# Recipe ‐ Grocery Converter
-## Introduction
+## Recipe ‐ Grocery Converter: Introduction
 
 The Recipe-Grocery List Converter is a web application designed to streamline the meal-planning process for users. The app will allow users to store recipes, generate grocery lists based on the ingredients required, and even suggest recipes from available groceries. By leveraging a recipe database, the app can convert typical recipe measurements (e.g., "1 cup of onions") into real-world grocery items (e.g., "1 onion") and scale recipes based on desired servings. Additionally, it will intelligently cross-reference users' grocery lists with their stored recipes, offering suggestions and highlighting any missing ingredients.
 
