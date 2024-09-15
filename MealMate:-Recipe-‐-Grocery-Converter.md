@@ -1,4 +1,3 @@
-# Recipe-Grocery List Converter Web App Proposal
 
 ## Introduction
 
