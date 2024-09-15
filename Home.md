@@ -30,3 +30,4 @@ After the deadline for proposals are in, students will put their names on lists 
 6   | [[Wahoo]]                                         | 1
 7   | [[API Hub]]                                       | 1
 8   | [[RecipMe]]                                       | 1
+8   | [[AI Showdown]]                                   | 1
