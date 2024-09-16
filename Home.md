@@ -34,3 +34,4 @@ After the deadline for proposals are in, students will put their names on lists 
 10  | [[Shelf (Media Space)]]                           | 1
 11  | [[Wait Times]]                                    | 1
 12  | [[MealMate]]                                      | 1
+13  | [[Mood‐Based Music Playlist Generator]]           | 1
