@@ -70,5 +70,5 @@ We’re building something that will make group activities and shared expenses a
 Join us in this exciting journey, and be a part of a project that promises to make a real impact. Let’s make ExpenseFusion the go-to solution for managing shared expenses—efficient, transparent, and revolutionary.
 
 
-## Code ownership:
+## Code ownership
 This project will remain proprietary to Org Tools & Solutions Inc upon completion of the application.
