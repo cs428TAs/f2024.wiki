@@ -25,7 +25,7 @@ After the deadline for proposals are in, students will put their names on lists 
 1   | [[Frasgird]]                                      | 0
 2   | [[PhoneWall]]                                     | 1
 3   | [[Spoons]]                                        | 1
-4   | [[Inventrack]]                                    | 1
+4   | [[Inventrack]]                                    | 6
 5   | [[Squad Up]]                                      | 1
 6   | [[Wahoo]]                                         | 1
 7   | [[API Hub]]                                       | 1
