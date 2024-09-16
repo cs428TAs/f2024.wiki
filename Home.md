@@ -38,3 +38,4 @@ After the deadline for proposals are in, students will put their names on lists 
 14  | [[Restaurant Passport]]                           | 1
 15  | [[HomeBase]]                                      | 1
 16  | [[ExpenseFusion]]                                 | 1
+17  | [[Gym Tracking App]]                              | 1
