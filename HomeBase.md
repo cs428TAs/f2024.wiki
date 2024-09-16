@@ -23,12 +23,14 @@ Trip Optimization:
 
 ## Components
 Web Application
+
 Frontend:
 - React.js, 
 - Google Maps API Integration
 - HTML
 - Typescript
 - CSS
+
 Backend: 
 - FASTAPI/Flask
 - Python
