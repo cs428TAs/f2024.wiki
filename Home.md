@@ -37,3 +37,4 @@ After the deadline for proposals are in, students will put their names on lists 
 13  | [[Mood‐Based Music Playlist Generator]]           | 1
 14  | [[Restaurant Passport]]                           | 1
 15  | [[HomeBase]]                                      | 1
+16  | [[ExpenseFusion]]                                 | 1
