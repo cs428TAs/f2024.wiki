@@ -23,6 +23,16 @@ Trip Optimization:
 
 ## Components
 Web Application
-Frontend: React, Google Maps API Integration
-Backend: FASTAPI/Flask
-Database: DynamoDB/ MongoDB
+Frontend:
+- React.js, 
+- Google Maps API Integration
+- HTML
+- Typescript
+- CSS
+Backend: 
+- FASTAPI/Flask
+- Python
+- Node.js
+
+Database: 
+- DynamoDB/ MongoDB
