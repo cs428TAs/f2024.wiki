@@ -24,6 +24,5 @@ Improvement increases when results are recorded and reflected on. In the gym, we
 * MongoDB
 * PostgresSQL/SQL
 
-
-
-
+## Team
+* Riley Sinema
