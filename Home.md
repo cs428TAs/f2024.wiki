@@ -35,3 +35,4 @@ After the deadline for proposals are in, students will put their names on lists 
 11  | [[Wait Times]]                                    | 1
 12  | [[MealMate]]                                      | 1
 13  | [[Mood‐Based Music Playlist Generator]]           | 1
+14  | [[Restaurant Passport]]                           | 1
