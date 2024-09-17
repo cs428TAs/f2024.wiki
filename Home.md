@@ -31,7 +31,7 @@ After the deadline for proposals are in, students will put their names on lists 
 7   | [[API Hub]]                                       | 1
 8   | [[RecipMe]]                                       | 1
 9   | [[AI Showdown]]                                   | 1
-10  | [[Shelf (Media Space)]]                           | 1
+10  | [[Shelf (Media Space)]]                           | 7
 11  | [[Wait Times]]                                    | 1
 12  | [[MealMate]]                                      | 1
 13  | [[Mood‐Based Music Playlist Generator]]           | 1
