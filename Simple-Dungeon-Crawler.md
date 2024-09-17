@@ -12,3 +12,6 @@ Beyond the functionality of the game, it must _feel_ like a dungeon crawler. The
 
 ## Conclusion
 To organize their efforts, the team will be encouraged to establish certain founding documents such as a design doc and declarations of intellectual property. Ultimately, this project will allow the team to break into the gaming industry by focusing on the foundations of what makes gaming fun i.e. stellar end-user experience, truly enjoyable gameplay mechanics/progression, and immersive graphics.
+
+### Team Members
+Tyler Porter, Takun Purba, Tyler Timothy, Jake Hunter, and Quinn Barret
