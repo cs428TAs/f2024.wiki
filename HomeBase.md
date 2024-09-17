@@ -5,7 +5,7 @@ HomeBase is your ultimate trip planning companion, designed to take the stress o
 * John Tappen
 * Adam Rounsville
 * Amisha Choudhary
-* Freddy Rios
+* Alfredo Rios
 * Matthew Thorin
 * Minami Ford
 
