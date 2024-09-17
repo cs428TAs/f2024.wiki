@@ -1,6 +1,4 @@
-# HomeBase
-
-## **Pitch**
+## **Overview**
 HomeBase is your ultimate trip planning companion, designed to take the stress out of organizing vacations. By seamlessly integrating with Google Maps, HomeBase allows you to group your favorite places, events, and activities into a comprehensive plan tailored to your family's interests. With HomeBase, you'll get optimized routes that ensure you can do everything you want, saving time and maximizing your experience. Whether you're planning a weekend getaway or an extended holiday, HomeBase helps you create a clear, efficient, and enjoyable trip plan that keeps everyone happy and on track.
 
 ## **Team**
