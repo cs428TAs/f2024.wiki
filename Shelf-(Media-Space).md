@@ -6,3 +6,13 @@ I love all the different forms of media. I'm constantly reading/listening to boo
 * Imagine if Goodreads, Steam reviews, and IMdB had a baby; that's Shelf
 * Share and receive recommendations from friends, and maybe a helpful algorithm, too
 * Enter discussion spaces where you can talk about your favorite games, movies, and TV shows. 
+
+
+# Members
+- Jonah Austin
+- Tiberius Baker
+- Holden Clark
+- David Gaag
+- Alden Howard
+- Anika Taylor
+- Cordell Thompson
