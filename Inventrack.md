@@ -11,5 +11,11 @@ A Shopify app that empowers merchants with real-time inventory tracking and seam
 * We would do this in React and Typescript, the current 340 language and framework.
 * The project features are fairly simple, leaves room for growth if we want to be creative with extra time. 
 
-
+# Members
+* Jaden Sterner
+* Caleb Hill
+* Savannah Smith
+* Bryson Armstrong
+* Spencer Fund
+* Elias Sanabria
 
