@@ -25,4 +25,9 @@ Improvement increases when results are recorded and reflected on. In the gym, we
 * PostgresSQL/SQL
 
 ## Team
+* Sam Berry
+* Mackenzie Cottle
+* Sarah Gonzales
+* Blake McGhie
+* Kayler Pope
 * Riley Sinema
