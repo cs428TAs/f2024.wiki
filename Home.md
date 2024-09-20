@@ -27,15 +27,14 @@ After the deadline for proposals are in, students will put their names on lists 
 3   | [[Spoons]]                                        | 1
 4   | [[Inventrack]]                                    | 6
 5   | [[Squad Up]]                                      | 1
-6   | [[Wahoo]]                                         | 1
-7   | [[API Hub]]                                       | 1
-8   | [[RecipeMe]]                                      | 1
-9   | [[AI Showdown]]                                   | 1
-10  | [[Shelf (Media Space)]]                           | 7
-11  | [[Wait Times]]                                    | 1
-12  | [[MealMate]]                                      | 1
-13  | [[Mood‐Based Music Playlist Generator]]           | 1
-14  | [[Restaurant Passport]]                           | 1
-15  | [[HomeBase]]                                      | 6
-16  | [[ExpenseFusion]]                                 | 1
-17  | [[Gym Tracking App]]                              | 6
+6   | [[API Hub]]                                       | 1
+7   | [[RecipeMe]]                                      | 1
+8   | [[AI Showdown]]                                   | 1
+9   | [[Shelf (Media Space)]]                           | 7
+10  | [[Wait Times]]                                    | 1
+11  | [[MealMate]]                                      | 1
+12  | [[Mood‐Based Music Playlist Generator]]           | 1
+13  | [[Restaurant Passport]]                           | 1
+14  | [[HomeBase]]                                      | 6
+15  | [[ExpenseFusion]]                                 | 1
+16  | [[Gym Tracking App]]                              | 6
