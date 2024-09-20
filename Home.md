@@ -29,7 +29,7 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[Squad Up]]                                      | 1
 6   | [[Wahoo]]                                         | 1
 7   | [[API Hub]]                                       | 1
-8   | [[RecipMe]]                                       | 1
+8   | [[RecipeMe]]                                      | 1
 9   | [[AI Showdown]]                                   | 1
 10  | [[Shelf (Media Space)]]                           | 7
 11  | [[Wait Times]]                                    | 1
