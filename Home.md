@@ -28,7 +28,7 @@ After the deadline for proposals are in, students will put their names on lists 
 4   | [[Inventrack]]                                    | 6
 5   | [[Squad Up]]                                      | 1
 6   | [[API Hub]]                                       | 1
-7   | [[RecipeMe]]                                      | 1
+7   | [[RecipeMe]]                                      | 5
 8   | [[AI Showdown]]                                   | 1
 9   | [[Shelf (Media Space)]]                           | 7
 10  | [[Wait Times]]                                    | 1
