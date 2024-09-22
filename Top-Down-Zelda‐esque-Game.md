@@ -10,3 +10,11 @@ For the programming side, a basic movement ability is necessary with the ability
 
 # Interesting Problems
 For this project, some of the most interesting problems would be how to make the mechanics interesting to play with as the player. If there is a way to create weapon mechanics that allow for multiple uses besides the linear, mindless use, that would create interesting problems on the programming side. Another interesting problem is being able to program a system for faster iteration in the dungeon design. Often, level design can be time consuming and costly, so creating a system that allows to fast design iteration would be an interesting problem as well as speeding up the process in the long run. 
+
+# Team
+* Sarah Beecroft
+* Devon Gneiting
+* Tanner Hartwell
+* Khai Hirschi
+* George Li
+* Derek McKinley
