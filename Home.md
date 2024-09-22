@@ -38,3 +38,4 @@ After the deadline for proposals are in, students will put their names on lists 
 14  | [[HomeBase]]                                      | 6
 15  | [[ExpenseFusion]]                                 | 1
 16  | [[Gym Tracking App]]                              | 6
+17  | [[Top Down Zelda‐esque Game]]                     | 6
