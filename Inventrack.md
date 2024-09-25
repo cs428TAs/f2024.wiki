@@ -19,15 +19,17 @@ A Shopify app that empowers merchants with real-time inventory tracking and seam
 * Spencer Fund
 * Elias Sanabria
 
-# Org Chart
+# Deliverables
+
+## Org Chart
 [![Inventrack Org Chart](https://github.com/user-attachments/assets/edc8b6e6-8970-4665-a3de-2956eedab980)](https://lucid.app/lucidchart/6eac5e59-c6ac-47d4-a72e-7927dc7c0981/view)
 ### Group Responsibilities:
-| Role                | Description |
-|---------------------|---|
+| Role                | Description                                                                                                                                                 |
+|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Project Manager     | Writes the weekly status report. Organizes team meetings and guides important decisions. Facilitates team cooperation. Assists in development where needed. |
-| Chief Architect     | Makes decisions about tech stack and code architecture. Helps keep project on schedule. Leads development where needed. |
-| UX/UI Specialist    | Makes decisions about website layout. Maintains a cohesive UI identity. Develops frontend code, especially the client-facing elements. |
-| Frontend Specialist | Leads frontend development, especially non-client-facing elements. Maintains API route requirements and types as needed. |
-| Backend Specialist  | Leads backend development. Implements API routes to facilitate the frontend needs. |
-| QA Specialist       | Ensures code  |
+| Chief Architect     | Makes decisions about tech stack and code architecture. Helps keep project on schedule. Leads development where needed.                                     |
+| UX/UI Specialist    | Makes decisions about website layout. Maintains a cohesive UI identity. Develops frontend code, especially the client-facing elements.                      |
+| Frontend Specialist | Leads frontend development, especially non-client-facing elements. Maintains API route requirements and types as needed.                                    |
+| Backend Specialist  | Leads backend development. Implements API routes to facilitate the frontend needs.                                                                          |
+| QA Specialist       | Ensures high code quality and enforces the API contract between frontend and backend.                                                                       |
 
