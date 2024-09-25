@@ -15,6 +15,9 @@ Have you ever seen a great recipe made by an Instagram, Facebook, or Pinterest c
 * Database for storing recipe related information (text, images, video)
 * Use of various existing API resources
 
+## Documents & Deliverables
+
+
 ## Team Members
 * Jack Sorensen
 * Layton Goeckeritz
