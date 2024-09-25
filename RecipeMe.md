@@ -17,6 +17,7 @@ Have you ever seen a great recipe made by an Instagram, Facebook, or Pinterest c
 
 ## Documents & Deliverables
 
+[Org Chart](https://github.com/user-attachments/files/17138689/Org.Chart.pdf)
 
 ## Team Members
 * Jack Sorensen
