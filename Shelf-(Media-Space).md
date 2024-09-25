@@ -8,7 +8,7 @@ I love all the different forms of media. I'm constantly reading/listening to boo
 * Enter discussion spaces where you can talk about your favorite games, movies, and TV shows. 
 
 
-# Members
+### Members
 - Jonah Austin
 - Tiberius Baker
 - Holden Clark
@@ -16,3 +16,8 @@ I love all the different forms of media. I'm constantly reading/listening to boo
 - Alden Howard
 - Anika Taylor
 - Cordell Thompson
+
+### Organization
+
+* Project Manager
+* Chief Architect
