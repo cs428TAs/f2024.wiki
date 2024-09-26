@@ -26,3 +26,6 @@ Improvement increases when results are recorded and reflected on. In the gym, we
 * Blake McGhie
 * Kayler Pope
 * Riley Sinema
+
+## Org Chart
+![image](https://github.com/user-attachments/assets/b9dc05a7-995c-490b-9c5b-2420a0ec0d7a)
