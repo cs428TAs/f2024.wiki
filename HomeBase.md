@@ -9,8 +9,9 @@ HomeBase is your ultimate trip planning companion, designed to take the stress o
 * Matthew Thorin
 * Minami Ford
 
-# Deliverables
-### 1.  Organization Chart and Role Requirements
+## Deliverables
+### 1. [Organization Chart and Role Requirements](https://github.com/cs428TAs/f2024/wiki/Organization-Chart-and-Role-Requirements/_edit)
+
 
 ## **UI Mockup**
 <img width="688" alt="Screenshot 2024-09-16 at 11 54 48 AM" src="https://github.com/user-attachments/assets/33bfd7fe-173f-4cfd-b8ca-2f055cfe4ba7">
