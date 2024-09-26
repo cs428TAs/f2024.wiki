@@ -19,7 +19,7 @@ I love all the different forms of media. I'm constantly reading/listening to boo
 
 ### Technologies
 * Frontend - React (TypeScript)
-* Backend - Javascript / Python (REST framework)?
+* Backend - Javascript / Python?
 
 ### Organization
 
