@@ -1,15 +1,25 @@
-## 1. Project Manage: Amisha Choudhary
+### 1. Project Manager: Amisha Choudhary
+* Ensure all the project deliverables are completed on time.
+* Ensure all team members understand their tasks, maintain regular meetings, and keep everyone aligned with the project timeline and objectives.
+* Track milestones and deliverables, adjust schedules as needed, and ensure the project stays on track for timely completion.
+* Identify potential risks or obstacles, address any challenges that arise, and ensure the team has the resources and support needed to succeed.
 
-## 2. Chief Architect: John Tappen
-### * Responsible for creating a cohesive and well-planned architecture and design across components.
+### 2. Chief Architect: John Tappen
+* Responsible for creating a cohesive and well-planned architecture and design across components.
 * Final word on design decisions
 * Fosters collaboration and communication across teams and with the PM
 
 
-## 3. Front End Engineer: Freddy Rios,  John Tappen
+### 3. Front End Engineer: Freddy Rios,  John Tappen
+* Responsible for creating a responsive, reliable, and simple frontend.
+* Collaborates frequently with Backend and UI/UX teams to ensure a united vision.
+* Designs and builds scaleable and reusable components.
 
-## 4. Back End Engineer: Matthew Thorin, Adam Rounsville
+### 4. Back End Engineer: Matthew Thorin, Adam Rounsville
 
-## UI/UX designer: Minami, Amisha Choudhary
+### 5. UI/UX designer: Minami, Amisha Choudhary
 
-## Quality Assurance: Amisha Choudhary
+### 6. Quality Assurance: Amisha Choudhary
+* Develop test cases, scenarios, and automated scripts to ensure that the software meets quality standards and functions as expected.
+* Thoroughly test the software, log defects, and communicate findings to the development team for resolution, ensuring that all issues are addressed.
+* Verify that the software adheres to the technical specifications, user requirements, and any industry standards, ensuring a smooth user experience and overall quality.
