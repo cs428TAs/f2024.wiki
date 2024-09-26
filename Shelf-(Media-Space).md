@@ -16,8 +16,38 @@ I love all the different forms of media. I'm constantly reading/listening to boo
 - Alden Howard
 - Anika Taylor
 - Cordell Thompson
-
 ### Organization
 
-* Project Manager
-* Chief Architect
+#### Organization Chart
+
+#### Organization Structure
+
+* **Project Manager** - Cordell Thompson
+  * Designs and has the final say on product MVP and functionality.
+  * Communicates with the Chief Architect and facilitates overall team communication.
+  * Organizes weekly meetings.
+  * Delivers weekly progress reports.
+* **Chief Architect** - David Gaag
+  * Architects and has final say on database design, API stubs (HTTP; endpoints, methods), etc.
+  * Communicates with the project manager and developers to refine architecture.
+  * Delivers architecture documents.
+* **UI/UX Designer** - Holden Clark
+  * Designs, has the final say on, and delivers mock-ups for UI.
+  * Works with and shares frontend developer(s) responsibilities when available.
+* **Frontend Developer** - Alden Howard, Tiber Baker
+  * Implements UI programmatically according to designs provided by the UI/UX Designer
+  * Follows architecture’s specification and implements client-side endpoints.
+* **Backend Developer** - Anika Taylor, Jonah Austin
+  * Implements API according to the architecture’s specification.
+  * Works with Database Engineer and external API Manager to implement services.
+  * Implements unit tests to ensure functionality.
+* **Database Engineer** - Anika Taylor, Holden Clark
+   * Designs and implements data storage schemas.
+   * Works with Backend Developer(s) to ensure integration.
+* **External API Manager** - Holden Clark
+   * Finds content APIs for each media type.
+   * Communicates with the backend developer(s) to ensure third-party API integration.
+* **QA** - Cordell Thompson, Jonah Austin
+   * Communicates with frontend and backend developers to assure unit test quality.
+   * Performs platform deployment and integration testing.
+   * Assists with bug fixing.
