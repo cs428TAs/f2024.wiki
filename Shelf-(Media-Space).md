@@ -16,6 +16,7 @@ I love all the different forms of media. I'm constantly reading/listening to boo
 - Alden Howard
 - Anika Taylor
 - Cordell Thompson
+
 ### Organization
 
 #### Organization Chart
