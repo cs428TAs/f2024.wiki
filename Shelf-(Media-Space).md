@@ -24,7 +24,7 @@ I love all the different forms of media. I'm constantly reading/listening to boo
 ### Organization
 
 #### Organization Chart
-TODO
+
 
 #### Organization Structure
 
