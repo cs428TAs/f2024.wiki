@@ -22,7 +22,7 @@ Improvement increases when results are recorded and reflected on. In the gym, we
 ## Team
 * Sam Berry
 * Mackenzie Cottle
-* Sarah Gonzales
+* Sarah Gonzalez
 * Blake McGhie
 * Kayler Pope
 * Riley Sinema
