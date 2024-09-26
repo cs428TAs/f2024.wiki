@@ -10,7 +10,7 @@ HomeBase is your ultimate trip planning companion, designed to take the stress o
 * Minami Ford
 
 # Deliverables
-## Organization Chart and Role Requirements
+### 1.  Organization Chart and Role Requirements
 
 ## **UI Mockup**
 <img width="688" alt="Screenshot 2024-09-16 at 11 54 48 AM" src="https://github.com/user-attachments/assets/33bfd7fe-173f-4cfd-b8ca-2f055cfe4ba7">
