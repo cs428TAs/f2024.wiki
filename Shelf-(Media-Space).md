@@ -17,6 +17,10 @@ I love all the different forms of media. I'm constantly reading/listening to boo
 - Anika Taylor
 - Cordell Thompson
 
+### Technologies
+* Frontend - React (TypeScript)
+* Backend - Javascript / Python (REST framework)?
+
 ### Organization
 
 #### Organization Chart
