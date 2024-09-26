@@ -8,17 +8,12 @@ Improvement increases when results are recorded and reflected on. In the gym, we
 * Social media aspect similar to Strava running app
 * Share workouts with other users
 
-# Possible Technologies
+# Technologies
 ## Backend
 * C#
-* Go
-* Python
 
 ## Frontend
-* React.js
 * C# Blazor
-* Or another framework that people are more experienced in/like more
-* ideally this would also be mobile app but web app is more approachable for a semester project
 
 ## Database
 * MongoDB
