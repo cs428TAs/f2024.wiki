@@ -32,10 +32,9 @@ After the deadline for proposals are in, students will put their names on lists 
 8   | [[AI Showdown]]                                   | 1
 9   | [[Shelf (Media Space)]]                           | 7
 10  | [[Wait Times]]                                    | 1
-11  | [[MealMate]]                                      | 1
-12  | [[Mood‐Based Music Playlist Generator]]           | 1
-13  | [[Restaurant Passport]]                           | 1
-14  | [[HomeBase]]                                      | 6
-15  | [[ExpenseFusion]]                                 | 1
-16  | [[Gym Tracking App]]                              | 6
-17  | [[Top Down Zelda‐esque Game]]                     | 6
+11  | [[Mood‐Based Music Playlist Generator]]           | 1
+12  | [[Restaurant Passport]]                           | 1
+13  | [[HomeBase]]                                      | 6
+14  | [[ExpenseFusion]]                                 | 1
+15  | [[Gym Tracking App]]                              | 6
+16  | [[Top Down Zelda‐esque Game]]                     | 6
