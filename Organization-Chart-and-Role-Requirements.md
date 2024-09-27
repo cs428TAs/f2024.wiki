@@ -16,8 +16,15 @@
 * Designs and builds scaleable and reusable components.
 
 ### 4. Back End Engineer: Matthew Thorin, Adam Rounsville
+* Responsible for creating a robust, scalable, secure, and reliable backend.
+* Design and implement APIs, ensuring smooth integration between the front end.
+* Manage and optimize databases, ensuring data security and efficient access.
+* Collaborate with the Chief Architect to ensure the backend aligns with the overall system architecture.
 
 ### 5. UI/UX designer: Minami, Amisha Choudhary
+* Visually design the frontend interface.
+* Create wireframes/prototypes for web page implementation.
+* Conduct usability tests and collect feedback to incorporate into the user interface and enhance the user experience.
 
 ### 6. Quality Assurance: Amisha Choudhary
 * Develop test cases, scenarios, and automated scripts to ensure that the software meets quality standards and functions as expected.
