@@ -11,6 +11,7 @@ HomeBase is your ultimate trip planning companion, designed to take the stress o
 
 ## Deliverables
 ### 1. [Organization Chart and Role Requirements](https://github.com/cs428TAs/f2024/wiki/Organization-Chart-and-Role-Requirements)
+### 2. Weekly Status Report
 
 
 ## **UI Mockup**
