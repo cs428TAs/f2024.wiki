@@ -15,7 +15,46 @@ To organize their efforts, the team will be encouraged to establish certain foun
 
 ## Team Members
 Tyler Porter, Takun Purba, Tyler Timothy, Jake Hunter, and Quinn Barret
+## Organization Chart
+![Org Chart Pic](https://github.com/cs428TAs/f2024/blob/main/SDCOrgChartPic.png) 
+
+## Dungeon Crawler Game Team Roles and Responsibilities
+
+### Tyler "Captain" Porter: Chief Architect and Aesthetics and UI Visionary
+- Develop prototypes and code architecture to communicate design concepts effectively.
+- Oversee the overall visual design and user interface of the dungeon crawler game.
+- Create cohesive art direction and style guides for the game's environments, characters, and UI elements.
+- Design intuitive and immersive user interfaces such as for inventory management, skill trees, and in-game menus.
+
+### Takun Purba: Product Manager and Chief Engineer of Adversarial Intelligence (Second in Command)
+- Manage the project timeline, milestones, and resource allocation for the dungeon crawler game development.
+- Coordinate with other team members to plan meetings, write status reports, and facilitate general team cooperation.
+- Oversee the implementation of artificial intelligence systems for enemy behaviors.
+- Design and implement pathfinding algorithms for intelligent enemy movement.
+- Create scalable difficulty systems that adapt to player skill levels.
+
+### Tyler Timothy: Principal Character Dynamics Specialist
+- Design and implement the player character(s) and possibly NPCs for the dungeon crawler.
+- Develop unique actions, abilities, skills, and progression systems for the player in collaboration with other team members.
+- Collaborate with the art team to ensure character designs align with the game's overall aesthetic.
+
+### Jake Hunter: Rewards, Testing, and Analysis Contractor
+- Design and implement a balanced reward system for the dungeon crawler, including loot drops, money, and/or experience points.
+- Conduct thorough playtesting sessions to identify bugs, balance issues, and areas for improvement.
+- Develop and maintain comprehensive test plans and documentation.
+- Provide regular reports on game balance, player engagement, and areas requiring adjustment.
+
+### Quinn Barret: Audio Experience Engineer
+- Create immersive soundscapes for various dungeon environments and game scenarios.
+- Compose original music tracks that enhance the atmosphere of the dungeon crawler.
+- Design and implement a dynamic audio system that responds to player actions and in-game events.
+- Collaborate with other team members to ensure audio elements complement the visual and gameplay experience.
+- Create engaging character interactions and dialogue systems to enhance the game's narrative.
+
+---
+
+***Note**: All roles and associated responsibilities are subject to change according to the needs of the team, as directed by Takun (Project Manager).
 
 ## Weekly Reports 
-[Week 1 Report](https://github.com/cs428TAs/f2024/blob/main/SDCWeek1.xlsx)
+[Week 1 Report](https://github.com/cs428TAs/f2024/blob/main/RESDCWeek1.xlsx)
 
