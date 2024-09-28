@@ -56,5 +56,5 @@ Tyler Porter, Takun Purba, Tyler Timothy, Jake Hunter, and Quinn Barret
 ***Note**: All roles and associated responsibilities are subject to change according to the needs of the team, as directed by Takun (Project Manager).
 
 ## Weekly Reports 
-[Week 1 Report](https://github.com/cs428TAs/f2024/blob/main/RESDCWeek1.xlsx)
+[Week 1 Report](https://github.com/cs428TAs/f2024/blob/main/FinalizedSDCWeek1.xlsx)
 
