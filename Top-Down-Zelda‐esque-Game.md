@@ -18,3 +18,6 @@ For this project, some of the most interesting problems would be how to make the
 * Khai Hirschi
 * George Li
 * Derek McKinley
+
+# Org Chart
+![Org Chart](https://github.com/ttan421/CS-428/blob/main/Org%20Chart.png)
