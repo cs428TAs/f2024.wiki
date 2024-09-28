@@ -15,3 +15,5 @@ To organize their efforts, the team will be encouraged to establish certain foun
 
 ## Team Members
 Tyler Porter, Takun Purba, Tyler Timothy, Jake Hunter, and Quinn Barret
+
+## Weekly Reports 
