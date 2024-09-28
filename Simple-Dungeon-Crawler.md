@@ -17,3 +17,5 @@ To organize their efforts, the team will be encouraged to establish certain foun
 Tyler Porter, Takun Purba, Tyler Timothy, Jake Hunter, and Quinn Barret
 
 ## Weekly Reports 
+[Week 1 Report](https://github.com/cs428TAs/f2024/blob/main/SDCWeek1.xlsx)
+
