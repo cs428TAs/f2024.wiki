@@ -25,6 +25,6 @@ UI/UX designer: Minami
 * Conduct usability tests and collect feedback to incorporate into the user interface and enhance the user experience.
 
 Quality Assurance tester: Amisha Choudhary
-* Test Case Creation & Execution**: Design and run test cases to validate key features like route optimization and Google Maps integration.
-* Bug Reporting**: Identify, document, and report bugs, ensuring clear descriptions for developers.
-* Usability & Performance Testing**: Assess usability and performance across devices to ensure a smooth user experience.
+* Design and run test cases to validate key features like route optimization and Google Maps integration.
+* Identify, document, and report bugs, ensuring clear descriptions for developers.
+* Assess usability and performance across devices to ensure a smooth user experience.
