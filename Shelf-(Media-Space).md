@@ -57,3 +57,7 @@ I love all the different forms of media. I'm constantly reading/listening to boo
    * Communicates with frontend and backend developers to assure unit test quality.
    * Performs platform deployment and integration testing.
    * Assists with bug fixing.
+
+####Status Reports
+
+
