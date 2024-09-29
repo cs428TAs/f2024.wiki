@@ -10,7 +10,7 @@ HomeBase is your ultimate trip planning companion, designed to take the stress o
 * Minami Ford
 
 ## Deliverables
-### 1. [Organization Chart and Role Requirements](https://github.com/cs428TAs/f2024/wiki/Organization-Chart-and-Role-Requirements)
+### 1. [Organization Chart and Role Requirements](https://github.com/cs428TAs/f2024/wiki/HomeBase-%E2%80%93%C2%A0Org-Chart-and-Role-Requirements)
 ### 2. [Weekly Status Reports](https://github.com/cs428TAs/f2024/wiki/Weekly-Staus-Reports) 
 
 
