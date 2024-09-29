@@ -10,12 +10,12 @@
 * Fosters collaboration and communication across teams and with the PM
 
 
-### 3. Front End Engineer: Freddy Rios,  John Tappen
+### 3. Frontend Engineers: Freddy Rios,  John Tappen
 * Responsible for creating a responsive, reliable, and simple frontend.
 * Collaborates frequently with Backend and UI/UX teams to ensure a united vision.
 * Designs and builds scaleable and reusable components.
 
-### 4. Back End Engineer: Matthew Thorin, Adam Rounsville
+### 4. Backend Engineers: Matthew Thorin, Adam Rounsville
 * Responsible for creating a robust, scalable, secure, and reliable backend.
 * Design and implement APIs, ensuring smooth integration between the front end.
 * Manage and optimize databases, ensuring data security and efficient access.
