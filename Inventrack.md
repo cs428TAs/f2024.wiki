@@ -1,6 +1,9 @@
 ### Table of Contents:
 * [Introduction](#introduction)
-* [Team Members]()
+* [Team Members](#team-members)
+* [Deliverables](#deliverables)
+  * [Org Chart](#org-chart)
+* [Status Reports](#status-reports)
 
 # Introduction
 ## Pitch
