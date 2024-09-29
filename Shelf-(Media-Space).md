@@ -24,7 +24,7 @@ I love all the different forms of media. I'm constantly reading/listening to boo
 ### Organization
 
 #### Organization Chart
-
+![Org Chart](https://github.com/cs428TAs/f2024/blob/main/ShelfOrgChart.jpeg)
 
 #### Organization Structure
 
