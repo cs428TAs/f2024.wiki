@@ -42,6 +42,4 @@ A Shopify app that empowers merchants with real-time inventory tracking and seam
 | QA Specialist       | Ensures high code quality and enforces the API contract between frontend and backend.                                                                       |
 
 # Status Reports
-| Week | Link |
-|------|------|
-|Sep 21-27 | [Link](https://docs.google.com/spreadsheets/d/1IBi9VifsXGuyQUnALF1kmmf2PUp4WmLsbyOgTIALTf0/edit?usp=sharing) |
+* [Sep 21-27](https://docs.google.com/spreadsheets/d/1IBi9VifsXGuyQUnALF1kmmf2PUp4WmLsbyOgTIALTf0/edit?usp=sharing)
