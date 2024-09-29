@@ -21,3 +21,6 @@ For this project, some of the most interesting problems would be how to make the
 
 # Org Chart
 ![Org Chart](https://github.com/ttan421/CS-428/blob/main/Org%20Chart.png)
+
+## Status Report
+[9/28/2024](https://github.com/ttan421/CS-428/blob/main/CS428-weekly-status-report%20(1).xlsx)
