@@ -21,7 +21,7 @@
 * Manage and optimize databases, ensuring data security and efficient access.
 * Collaborate with the Chief Architect to ensure the backend aligns with the overall system architecture.
 
-### 5. UI/UX designer: Minami, Amisha Choudhary
+### 5. UI/UX designer: Minami Ford, Amisha Choudhary
 * Visually design the frontend interface.
 * Create wireframes/prototypes for web page implementation.
 * Conduct usability tests and collect feedback to incorporate into the user interface and enhance the user experience.
