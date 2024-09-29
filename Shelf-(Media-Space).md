@@ -59,5 +59,5 @@ I love all the different forms of media. I'm constantly reading/listening to boo
    * Assists with bug fixing.
 
 ### Status Reports
-[https://github.com/cs428TAs/f2024/blob/main/ShelfStatRep9_28_24.pdf](Status Report: 09/28/2024)
+[Shelf Status Report 09/28/2024](https://github.com/cs428TAs/f2024/blob/main/ShelfStatRe09_28_2024.png)
 
