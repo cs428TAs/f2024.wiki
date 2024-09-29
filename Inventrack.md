@@ -1,3 +1,6 @@
+### Table of Contents:
+* [Pitch](#pitch)
+
 # Pitch
 A Shopify app that empowers merchants with real-time inventory tracking and seamless updates, helping them stay on top of stock levels effortlessly. Streamline operations, reduce manual errors, and ensure product availability for a smoother customer experience.
 
@@ -33,3 +36,7 @@ A Shopify app that empowers merchants with real-time inventory tracking and seam
 | Backend Specialist  | Leads backend development. Implements API routes to facilitate the frontend needs.                                                                          |
 | QA Specialist       | Ensures high code quality and enforces the API contract between frontend and backend.                                                                       |
 
+# Status Reports
+| Week | Link |
+|------|------|
+|Sep 21-27 | [Link](https://docs.google.com/spreadsheets/d/1IBi9VifsXGuyQUnALF1kmmf2PUp4WmLsbyOgTIALTf0/edit?usp=sharing) |
