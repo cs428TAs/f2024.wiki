@@ -1,3 +1,5 @@
+# Role Requirements
+
 ### 1. Project Manager: Amisha Choudhary
 * Ensure all the project deliverables are completed on time.
 * Ensure all team members understand their tasks, maintain regular meetings, and keep everyone aligned with the project timeline and objectives.
@@ -30,3 +32,7 @@
 * Develop test cases, scenarios, and automated scripts to ensure that the software meets quality standards and functions as expected.
 * Thoroughly test the software, log defects, and communicate findings to the development team for resolution, ensuring that all issues are addressed.
 * Verify that the software adheres to the technical specifications, user requirements, and any industry standards, ensuring a smooth user experience and overall quality.
+
+# Org Chart
+![Org chart](https://github.com/user-attachments/assets/3c0731ef-ede9-4365-90ff-3393b99abb6e)
+
