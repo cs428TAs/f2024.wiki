@@ -29,3 +29,13 @@ Have you ever seen a great recipe made by an Instagram, Facebook, or Pinterest c
 * Melissa Morris
 * Justin Nielsen
 * Hannah Spigarelli
+
+## Roles
+| Role | Responsibilities|
+| ---------- | ----------|
+| Chief Architect | - Make decisions on technologies used <br> - Design code architecture <br> - Review others' code and enforce architecture |
+| Project Manager | - Define product vision and strategy <br> - Develop product roadmaps <br> - Coordinate with team members to assign weekly tasks |
+| Research and Development | - Research technologies and tools for use in product <br> - Answering questions from developers about use of certain products/packages |
+| Backend Engineer | - Setup CRUD operations with database <br> - Setup communication with frontend <br> - Work with needed API's to retrieve and extract information|
+| Frontend Engineer | - Design and oversee the frontend architecture <br> - Design and implement UI features for effective user experiences <br> - Ensure frontend code quality and best practices |
+| Quality Assurance | - Develop and implement QA strategies and processes <br> - Ensure product quality through testing and validation <br> - Log and report any bugs and issues found|
