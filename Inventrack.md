@@ -3,6 +3,7 @@
 * [Team Members](#team-members)
 * [Deliverables](#deliverables)
   * [Org Chart](#org-chart)
+  * [Project Requirements](#project-requirements)
 * [Status Reports](#status-reports)
 
 # Introduction
@@ -40,6 +41,9 @@ A Shopify app that empowers merchants with real-time inventory tracking and seam
 | Frontend Specialist | Leads frontend development, especially non-client-facing elements. Maintains API route requirements and types as needed.                                    |
 | Backend Specialist  | Leads backend development. Implements API routes to facilitate the frontend needs.                                                                          |
 | QA Specialist       | Ensures high code quality and enforces the API contract between frontend and backend.                                                                       |
+
+## Project Requirements
+- [Published Google Docs Link](https://docs.google.com/document/d/e/2PACX-1vQpxU4IOTHEU6-mRQc0eAPIS1jZXOFIBO4MrGqYCD0wR2sD2qg_0xxvRWni-89AJmiBvxW0Jp0MFY_-/pub)
 
 # Status Reports
 * [Status Report for Sep 21-27](https://docs.google.com/spreadsheets/d/1IBi9VifsXGuyQUnALF1kmmf2PUp4WmLsbyOgTIALTf0/edit?usp=sharing)
