@@ -12,7 +12,7 @@ HomeBase is your ultimate trip planning companion, designed to take the stress o
 ## Deliverables
 1. [Organization Chart and Role Requirements](https://github.com/cs428TAs/f2024/wiki/HomeBase-%E2%80%93%C2%A0Org-Chart-and-Role-Requirements)
 2. [Weekly Status Reports](https://github.com/cs428TAs/f2024/wiki/HomeBase-%E2%80%93%C2%A0Weekly-Status-Reports) 
-
+3. [Project requirements document](https://docs.google.com/document/d/1_HjEo3Z3yFUrl3GE6hv-anEqbfjdcJMvjwwWuv0-g6c/edit?usp=sharing)
 ## Design
 ### Design Doc
 https://docs.google.com/document/d/1XVI9xbByIJJCWi6W0VKOSh84-gYG2PiKpzQCAvZBCf0/edit
