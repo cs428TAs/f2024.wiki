@@ -15,7 +15,9 @@ HomeBase is your ultimate trip planning companion, designed to take the stress o
 3. [Project Requirements](https://docs.google.com/document/d/1_HjEo3Z3yFUrl3GE6hv-anEqbfjdcJMvjwwWuv0-g6c/edit?usp=sharing)
 ## Design
 ### Design Doc
-[Design documentation](https://docs.google.com/document/d/1XVI9xbByIJJCWi6W0VKOSh84-gYG2PiKpzQCAvZBCf0/edit)### UI Mockup
+[Design documentation](https://docs.google.com/document/d/1XVI9xbByIJJCWi6W0VKOSh84-gYG2PiKpzQCAvZBCf0/edit)
+
+### UI Mockup
 <img width="688" alt="Screenshot 2024-09-16 at 11 54 48 AM" src="https://github.com/user-attachments/assets/33bfd7fe-173f-4cfd-b8ca-2f055cfe4ba7">
 
 ## Features
