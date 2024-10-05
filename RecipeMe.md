@@ -19,6 +19,8 @@ Have you ever seen a great recipe made by an Instagram, Facebook, or Pinterest c
 
 [Org Chart](https://github.com/user-attachments/files/17138689/Org.Chart.pdf)
 
+[Requirements](https://docs.google.com/document/d/11LcDYfVBZ6Gdo2PUEIgSul2T-bVHQF-3xFACHbaPzXk/edit?usp=sharing)
+
 ## Status Reports
 [9/28 Status Report](https://github.com/user-attachments/files/17191933/Base.Status.report.xlsx)
 
