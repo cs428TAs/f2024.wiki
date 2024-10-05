@@ -57,5 +57,5 @@ Tyler Porter, Takun Purba, Tyler Timothy, Jake Hunter, and Quinn Barret
 ## Requirement Document (Deliverable #3):
 [Project Requirements](https://docs.google.com/document/d/1tDQma5vA5jTqh3A8xVvTVs1fTeOVT1PEQZ5c775dRwc/edit?usp=sharing)
 ## Weekly Reports 
-[Week 1 Report](https://github.com/cs428TAs/f2024/blob/main/FinalizedSDCWeek1.xlsx)
-
+[Week 1 Report](https://github.com/cs428TAs/f2024/blob/main/FinalizedSDCWeek1.xlsx)  
+[Week 2 Report](https://github.com/cs428TAs/f2024/blob/main/FinalizedStatReportWeek2.xlsx)
