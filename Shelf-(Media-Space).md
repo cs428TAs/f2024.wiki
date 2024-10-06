@@ -63,5 +63,6 @@ I love all the different forms of media. I'm constantly reading/listening to boo
 
 ### Status Reports
 [Shelf Status Report 09/28/2024](https://github.com/cs428TAs/f2024/blob/main/ShelfStatRe09_28_2024.png)
+
 [10/5/2024](https://docs.google.com/spreadsheets/d/13Tzz_DjxPRm9oXBQAWwWF01jkQ2LxtoBdDJrggLW0wg/edit?usp=sharing)
 
