@@ -30,5 +30,6 @@ Improvement increases when results are recorded and reflected on. In the gym, we
 ## Org Chart
 ![image](https://github.com/user-attachments/assets/b9dc05a7-995c-490b-9c5b-2420a0ec0d7a)
 
-## Status Report
+## Status Reports
 [9/28/2024](https://docs.google.com/spreadsheets/d/1eeYv4QD56a0g7y5zKjMfYnvOFzELFDYB/edit?usp=sharing&ouid=111886133828194783929&rtpof=true&sd=true)
+[10/5/2024](https://docs.google.com/spreadsheets/d/184nIxA92gtgANUqWeOXxCGCZFw0Bg1-U/edit?gid=1979121238#gid=1979121238)
