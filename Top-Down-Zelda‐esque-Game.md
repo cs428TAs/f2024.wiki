@@ -24,3 +24,4 @@ For this project, some of the most interesting problems would be how to make the
 
 ## Status Report
 [9/28/2024](https://github.com/ttan421/CS-428/blob/main/CS428-weekly-status-report%20(1).xlsx)
+[10/5/2024](https://github.com/ttan421/CS-428/blob/main/CS428-weekly-status-report_10-5.xlsx)
