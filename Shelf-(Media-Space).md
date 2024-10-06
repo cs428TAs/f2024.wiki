@@ -58,6 +58,10 @@ I love all the different forms of media. I'm constantly reading/listening to boo
    * Performs platform deployment and integration testing.
    * Assists with bug fixing.
 
+### Requirements Document
+[Requirements Document](https://docs.google.com/document/d/1LBDZ22GkEOeqTC7jzEvTQtZ01vl_EroPd6hhliLqnI4/edit?usp=sharing)
+
 ### Status Reports
 [Shelf Status Report 09/28/2024](https://github.com/cs428TAs/f2024/blob/main/ShelfStatRe09_28_2024.png)
+[10/5/2024](https://docs.google.com/spreadsheets/d/13Tzz_DjxPRm9oXBQAWwWF01jkQ2LxtoBdDJrggLW0wg/edit?usp=sharing)
 
