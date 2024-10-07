@@ -22,6 +22,9 @@ For this project, some of the most interesting problems would be how to make the
 # Org Chart
 ![Org Chart](https://github.com/ttan421/CS-428/blob/main/Org%20Chart.png)
 
+## Requirements Document
+[Link](https://docs.google.com/document/d/1wFd7x0BJqX6qi5WH4Hb01tMP8ZFrdiuEx-_LR3bVOOk/edit?usp=sharing)
+
 ## Status Report
 [9/28/2024](https://github.com/ttan421/CS-428/blob/main/CS428-weekly-status-report%20(1).xlsx) <br>
 [10/5/2024](https://github.com/ttan421/CS-428/blob/main/CS428-weekly-status-report_10-5.xlsx)
