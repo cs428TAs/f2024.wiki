@@ -46,7 +46,7 @@ A Shopify app that empowers merchants with real-time inventory tracking and seam
 - [Published Google Docs Link](https://docs.google.com/document/d/e/2PACX-1vQpxU4IOTHEU6-mRQc0eAPIS1jZXOFIBO4MrGqYCD0wR2sD2qg_0xxvRWni-89AJmiBvxW0Jp0MFY_-/pub)
 
 ## PERT Chart
-[Lucid Chart](https://lucid.app/publicSegments/view/39c766a5-5bd9-4411-b12f-452583100b35)
+- [Published Lucid Chart](https://lucid.app/lucidchart/2150b909-e02b-4145-9052-551f127e44a0/view)
 
 
 ## Gant Chart
