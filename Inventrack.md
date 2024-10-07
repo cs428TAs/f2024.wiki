@@ -45,6 +45,13 @@ A Shopify app that empowers merchants with real-time inventory tracking and seam
 ## Project Requirements
 - [Published Google Docs Link](https://docs.google.com/document/d/e/2PACX-1vQpxU4IOTHEU6-mRQc0eAPIS1jZXOFIBO4MrGqYCD0wR2sD2qg_0xxvRWni-89AJmiBvxW0Jp0MFY_-/pub)
 
+## PERT Chart
+[Lucid Chart](https://lucid.app/publicSegments/view/39c766a5-5bd9-4411-b12f-452583100b35)
+
+
+## Gant Chart
+- [Published Google Sheets Link](https://docs.google.com/spreadsheets/d/e/2PACX-1vSfqbPftPydjSBxonw5CwmjeD4WAU-CFX5BiO6Hof9n330j0pMIIL9HXLoLC4SzNZBDEPe996wi31sg/pubhtml)
+
 # Status Reports
 * [Status Report for Sep 21-27](https://docs.google.com/spreadsheets/d/1IBi9VifsXGuyQUnALF1kmmf2PUp4WmLsbyOgTIALTf0/edit?usp=sharing)
 * [Status Report for Sep 28-Oct 4](https://docs.google.com/spreadsheets/d/1JjdF_tz3UVFrmauHjZQ-DZGU5S2U2qaW4zQ9Honb7xw/edit?usp=sharing)
