@@ -4,6 +4,8 @@
 * [Deliverables](#deliverables)
   * [Org Chart](#org-chart)
   * [Project Requirements](#project-requirements)
+  * [PERT Chart](#pert-chart)
+  * [Gantt Chart](#gantt-chart)
 * [Status Reports](#status-reports)
 
 # Introduction
@@ -48,8 +50,7 @@ A Shopify app that empowers merchants with real-time inventory tracking and seam
 ## PERT Chart
 - [Published Lucid Chart](https://lucid.app/lucidchart/2150b909-e02b-4145-9052-551f127e44a0/view)
 
-
-## Gant Chart
+## Gantt Chart
 - [Published Google Sheets Link](https://docs.google.com/spreadsheets/d/e/2PACX-1vSfqbPftPydjSBxonw5CwmjeD4WAU-CFX5BiO6Hof9n330j0pMIIL9HXLoLC4SzNZBDEPe996wi31sg/pubhtml)
 
 # Status Reports
