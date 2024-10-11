@@ -33,6 +33,9 @@ Improvement increases when results are recorded and reflected on. In the gym, we
 ## Requirements Document
 [Link](https://docs.google.com/document/d/12CHI7wjaA8fzWkGCb0RNGsgMzybtVb96adgkN6dlV1s/edit#heading=h.c5x7nfalyxrh)
 
+## PERT Chart
+![PERTChart](https://github.com/user-attachments/assets/7730d3e4-ef59-442d-8a2e-9174eafbb068)
+
 ## Status Reports
 [9/28/2024](https://docs.google.com/spreadsheets/d/1eeYv4QD56a0g7y5zKjMfYnvOFzELFDYB/edit?usp=sharing&ouid=111886133828194783929&rtpof=true&sd=true)
 
