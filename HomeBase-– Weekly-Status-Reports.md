@@ -1,3 +1,5 @@
 [Status Report (09/28/24)](https://byu-my.sharepoint.com/:x:/g/personal/amishac_byu_edu/EUshoWs7mbtHr3GbfgXLEYEBx3g7lLSTUEnK3u8I5Hm0JA?e=Ej9Khq)
 
 [Status Report (10/05/24)](https://byu-my.sharepoint.com/:x:/g/personal/amishac_byu_edu/EUshoWs7mbtHr3GbfgXLEYEBva0NIXy51qHKwpSDJC6BdA?e=5rnhcT)
+
+[Status Report (10/12/24)](https://byu-my.sharepoint.com/:x:/r/personal/amishac_byu_edu/Documents/CS428-weekly-status-report%203.xlsx?d=wfa0fd1f1e2584ebfbda376c01ffe2555&csf=1&web=1&e=aoRUKI&nav=MTVfezAwMDAwMDAwLTAwMDEtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMH0)
