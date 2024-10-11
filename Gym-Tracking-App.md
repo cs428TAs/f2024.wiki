@@ -37,6 +37,10 @@ Improvement increases when results are recorded and reflected on. In the gym, we
 ![PERTChart](https://github.com/user-attachments/assets/7730d3e4-ef59-442d-8a2e-9174eafbb068)
 This jpeg is pretty small so here is the [link](https://drive.google.com/file/d/1zZsEs9ewHvf8M9T97-FVBMseXM2qhcQ7/view?usp=sharing)
 
+## Gantt Chart
+<img width="1288" alt="Gantt Chart" src="https://github.com/user-attachments/assets/ff25851f-af1d-4ca9-ab59-40d79219a8b0">
+KEY: Blue(frontend team), Green(combined team), Yellow(backend team)
+
 ## Status Reports
 [9/28/2024](https://docs.google.com/spreadsheets/d/1eeYv4QD56a0g7y5zKjMfYnvOFzELFDYB/edit?usp=sharing&ouid=111886133828194783929&rtpof=true&sd=true)
 
