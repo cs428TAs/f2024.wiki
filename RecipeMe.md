@@ -21,6 +21,10 @@ Have you ever seen a great recipe made by an Instagram, Facebook, or Pinterest c
 
 [Requirements](https://docs.google.com/document/d/11LcDYfVBZ6Gdo2PUEIgSul2T-bVHQF-3xFACHbaPzXk/edit?usp=sharing)
 
+[Pert chart](https://github.com/user-attachments/files/17344861/Blank.board.-.Pert.pdf)
+[Gantt chart](https://github.com/user-attachments/files/17344863/Online.Gantt.20241011.pdf)
+
+
 ## Status Reports
 [9/28 Status Report](https://github.com/user-attachments/files/17191933/Base.Status.report.xlsx)
 [10/5 Status Report](https://github.com/user-attachments/files/17268120/10-5.status.report.xlsx)
