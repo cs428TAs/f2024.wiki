@@ -21,8 +21,7 @@ Have you ever seen a great recipe made by an Instagram, Facebook, or Pinterest c
 
 [Requirements](https://docs.google.com/document/d/11LcDYfVBZ6Gdo2PUEIgSul2T-bVHQF-3xFACHbaPzXk/edit?usp=sharing)
 
-[Pert Chart](https://github.com/user-attachments/files/17345164/Blank.board.-.Pert.1.pdf)
-
+[Pert Chart](https://github.com/user-attachments/files/17348116/RecipeMe.pdf)
 
 [Gantt Chart](https://github.com/user-attachments/files/17344863/Online.Gantt.20241011.pdf)
 
