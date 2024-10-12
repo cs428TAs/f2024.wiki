@@ -60,7 +60,8 @@ Tyler Porter, Takun Purba, Tyler Timothy, Jake Hunter, and Quinn Barret
 ![Pert Chart Pic](https://github.com/cs428TAs/f2024/blob/main/perttChartPic.png)     
 Download here:[Pert PDF](https://github.com/cs428TAs/f2024/blob/main/Pert%20chart.pdf)   
 ![Gant Chart Pic](https://github.com/cs428TAs/f2024/blob/main/ganttChartPic.png)    
-Download here:[Gantt PDF](https://github.com/cs428TAs/f2024/blob/main/SDH%20gantt%20chart.pdf)   
+Download here:[Gantt PDF](https://github.com/cs428TAs/f2024/blob/main/SDH%20gantt%20chart.pdf) 
+***Note**: These are all individual estimates that will be updated. The final 3 weeks have been set aside as test as well as marrying the components together. But since it didn't make sense to create a section for a single assignment I did not add it to the pert or Gant chart. If needed I will add it though.  
 ## Weekly Reports 
 [Week 1 Report](https://github.com/cs428TAs/f2024/blob/main/FinalizedSDCWeek1.xlsx)  
 [Week 2 Report](https://github.com/cs428TAs/f2024/blob/main/FinalizedStatReportWeek2.xlsx)  
