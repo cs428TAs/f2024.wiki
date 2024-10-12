@@ -56,6 +56,11 @@ Tyler Porter, Takun Purba, Tyler Timothy, Jake Hunter, and Quinn Barret
 ***Note**: All roles and associated responsibilities are subject to change according to the needs of the team, as directed by Takun (Project Manager).
 ## Requirement Document (Deliverable #3):
 [Project Requirements](https://docs.google.com/document/d/1tDQma5vA5jTqh3A8xVvTVs1fTeOVT1PEQZ5c775dRwc/edit?usp=sharing)
+## Pert and Gantt Chart 
+![Pert Chart Pic](https://github.com/cs428TAs/f2024/blob/main/perttChartPic.png)     
+Download here:[Pert PDF](https://github.com/cs428TAs/f2024/blob/main/Pert%20chart.pdf)   
+![Gant Chart Pic](https://github.com/cs428TAs/f2024/blob/main/ganttChartPic.png)    
+Download here:[Gantt PDF](https://github.com/cs428TAs/f2024/blob/main/SDH%20gantt%20chart.pdf)   
 ## Weekly Reports 
 [Week 1 Report](https://github.com/cs428TAs/f2024/blob/main/FinalizedSDCWeek1.xlsx)  
 [Week 2 Report](https://github.com/cs428TAs/f2024/blob/main/FinalizedStatReportWeek2.xlsx)  
