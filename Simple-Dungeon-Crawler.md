@@ -59,3 +59,4 @@ Tyler Porter, Takun Purba, Tyler Timothy, Jake Hunter, and Quinn Barret
 ## Weekly Reports 
 [Week 1 Report](https://github.com/cs428TAs/f2024/blob/main/FinalizedSDCWeek1.xlsx)  
 [Week 2 Report](https://github.com/cs428TAs/f2024/blob/main/FinalizedStatReportWeek2.xlsx)
+[Week 3 Report](https://github.com/cs428TAs/f2024/blob/main/FinalizedStatReportWeek3.xlsx)
