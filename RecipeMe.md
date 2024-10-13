@@ -29,6 +29,7 @@ Have you ever seen a great recipe made by an Instagram, Facebook, or Pinterest c
 ## Status Reports
 [9/28 Status Report](https://github.com/user-attachments/files/17191933/Base.Status.report.xlsx)
 [10/5 Status Report](https://github.com/user-attachments/files/17268120/10-5.status.report.xlsx)
+[10-12 Status Report](https://github.com/user-attachments/files/17353031/10-12.xlsx)
 
 
 ## Team Members
