@@ -61,6 +61,11 @@ I love all the different forms of media. I'm constantly reading/listening to boo
 ### Requirements Document
 [Requirements Document](https://docs.google.com/document/d/1LBDZ22GkEOeqTC7jzEvTQtZ01vl_EroPd6hhliLqnI4/edit?usp=sharing)
 
+### PERT and Gantt Charts
+![Shelf PERT Chart](https://github.com/cs428TAs/f2024/blob/main/Shelf%20PERT%20Chart.png)
+
+[Gantt Chart](https://docs.google.com/spreadsheets/d/1brJYRo7LqNpp4i4XPLeW_KZuEUTCsj5pdCGYPf_6yvU/edit?usp=sharing)
+
 ### Status Reports
 [Shelf Status Report 09/28/2024](https://github.com/cs428TAs/f2024/blob/main/ShelfStatRe09_28_2024.png)
 
