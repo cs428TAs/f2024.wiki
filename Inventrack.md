@@ -31,18 +31,45 @@ A Shopify app that empowers merchants with real-time inventory tracking and seam
 * Elias Sanabria
 
 # Deliverables
+> For the purposes of these deliverable descriptions, the word "Published" denotes a publicly accessible document, viewable to anyone with the link on this wiki.
 
-## Org Chart
-[![Inventrack Org Chart](https://github.com/user-attachments/assets/edc8b6e6-8970-4665-a3de-2956eedab980)](https://lucid.app/lucidchart/6eac5e59-c6ac-47d4-a72e-7927dc7c0981/view)
-### Group Responsibilities:
-| Role                | Description                                                                                                                                                 |
-|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Project Manager     | Writes the weekly status report. Organizes team meetings and guides important decisions. Facilitates team cooperation. Assists in development where needed. |
-| Chief Architect     | Makes decisions about tech stack and code architecture. Helps keep project on schedule. Leads development where needed.                                     |
-| UX/UI Specialist    | Makes decisions about website layout. Maintains a cohesive UI identity. Develops frontend code, especially the client-facing elements.                      |
-| Frontend Specialist | Leads frontend development, especially non-client-facing elements. Maintains API route requirements and types as needed.                                    |
-| Backend Specialist  | Leads backend development. Implements API routes to facilitate the frontend needs.                                                                          |
-| QA Specialist       | Ensures high code quality and enforces the API contract between frontend and backend.                                                                       |
+## Org Chart & Responsibilities
+<details><summary>Click to expand</summary>
+<h3>Org Chart
+<a href="https://lucid.app/lucidchart/6eac5e59-c6ac-47d4-a72e-7927dc7c0981/view"><img src="https://github.com/user-attachments/assets/edc8b6e6-8970-4665-a3de-2956eedab980" alt="Inventrack Org Chart"/></a>
+
+<h3>Group Responsibilities:</h3>
+<table>
+  <tr>
+    <th>Role</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>Project Manager</td>
+    <td>Writes the weekly status report. Organizes team meetings and guides important decisions. Facilitates team cooperation. Assists in development where needed.</td>
+  </tr>
+  <tr>
+    <td>Chief Architect</td>
+    <td>Makes decisions about tech stack and code architecture. Helps keep project on schedule. Leads development where needed.</td>
+  </tr>
+  <tr>
+    <td>UX/UI Specialist</td>
+    <td>Makes decisions about website layout. Maintains a cohesive UI identity. Develops frontend code, especially the client-facing elements.</td>
+  </tr>
+  <tr>
+    <td>Frontend Specialist</td>
+    <td>Leads frontend development, especially non-client-facing elements. Maintains API route requirements and types as needed.</td>
+  </tr>
+  <tr>
+    <td>Backend Specialist</td>
+    <td>Leads backend development. Implements API routes to facilitate the frontend needs.</td>
+  </tr>
+  <tr>
+    <td>QA Specialist</td>
+    <td>Ensures high code quality and enforces the API contract between frontend and backend.</td>
+  </tr>
+</table>
+</details>
 
 ## Project Requirements
 - [Published Google Docs Link](https://docs.google.com/document/d/e/2PACX-1vQpxU4IOTHEU6-mRQc0eAPIS1jZXOFIBO4MrGqYCD0wR2sD2qg_0xxvRWni-89AJmiBvxW0Jp0MFY_-/pub)
@@ -51,7 +78,12 @@ A Shopify app that empowers merchants with real-time inventory tracking and seam
 - [Published Lucid Chart](https://lucid.app/lucidchart/2150b909-e02b-4145-9052-551f127e44a0/view)
 
 ## Gantt Chart
+
 - [Published Google Sheets Link](https://docs.google.com/spreadsheets/d/e/2PACX-1vSfqbPftPydjSBxonw5CwmjeD4WAU-CFX5BiO6Hof9n330j0pMIIL9HXLoLC4SzNZBDEPe996wi31sg/pubhtml)
+
+## Architecture & Design Document
+- [Published Google Docs Link](https://docs.google.com/document/d/e/2PACX-1vQAxEKzIFDK7XojkINoeIPSAiigejgZsYffYXuUHS8wGlm1sDtLUNQl_GzAVu1DN3PnyRyy6xLlCfWY/pub)
+- [Published Lucidchart Design Document](https://lucid.app/lucidchart/aa0926ab-f895-4316-ba0b-53c88f7e4622/view)
 
 # Status Reports
 * [Status Report for Sep 21-27](https://docs.google.com/spreadsheets/d/1IBi9VifsXGuyQUnALF1kmmf2PUp4WmLsbyOgTIALTf0/edit?usp=sharing)
