@@ -41,6 +41,10 @@ This jpeg is pretty small so here is the [link](https://drive.google.com/file/d/
 <img width="1288" alt="Gantt Chart" src="https://github.com/user-attachments/assets/ff25851f-af1d-4ca9-ab59-40d79219a8b0">
 KEY: Blue(frontend team), Green(combined team), Yellow(backend team)
 
+## Architecture/Design Doc
+[design.pdf](https://github.com/user-attachments/files/17438996/design.pdf)
+[Link](https://drive.google.com/file/d/1HmVeMD9Z74eg9h-s9DElS3EobUHOMEyt/view?usp=sharing)
+
 ## Status Reports
 [9/28/2024](https://docs.google.com/spreadsheets/d/1eeYv4QD56a0g7y5zKjMfYnvOFzELFDYB/edit?usp=sharing&ouid=111886133828194783929&rtpof=true&sd=true)
 
