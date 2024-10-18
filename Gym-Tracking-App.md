@@ -42,7 +42,7 @@ This jpeg is pretty small so here is the [link](https://drive.google.com/file/d/
 KEY: Blue(frontend team), Green(combined team), Yellow(backend team)
 
 ## Architecture/Design Doc
-<img width="1288" alt="Architecture/Design Doc" src="https://github.com/user-attachments/files/17438996/design.pdf">
+![design](https://github.com/user-attachments/assets/66438450-0b71-4a41-8475-e2205a44dd0c)
 [Link](https://drive.google.com/file/d/1HmVeMD9Z74eg9h-s9DElS3EobUHOMEyt/view?usp=sharing)
 
 ## Status Reports
