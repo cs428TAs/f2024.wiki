@@ -16,7 +16,7 @@ HomeBase is your ultimate trip planning companion, designed to take the stress o
 4. [PERT and Gantt Charts](https://byu-my.sharepoint.com/:w:/g/personal/amishac_byu_edu/Eb3oDMPIKUNGgmCdYny7-6YBAYlUv0SG6MGfYDL5oz_IYg?e=LGO9KA)
 ## Design
 ### Design Doc
-[Design documentation](https://docs.google.com/document/d/1XVI9xbByIJJCWi6W0VKOSh84-gYG2PiKpzQCAvZBCf0/edit)
+[Design Doc](https://docs.google.com/document/d/1XVI9xbByIJJCWi6W0VKOSh84-gYG2PiKpzQCAvZBCf0/edit)
 
 ### UI Mockup
 <img width="688" alt="Screenshot 2024-09-16 at 11 54 48 AM" src="https://github.com/user-attachments/assets/33bfd7fe-173f-4cfd-b8ca-2f055cfe4ba7">
