@@ -42,6 +42,13 @@ For this project, some of the most interesting problems would be how to make the
 [Pert chart](https://github.com/sarahmib/CS428/blob/main/CS%20428%20Zelda%20Game%20PERT%20Chart.pdf)
 [Gantt chart](https://github.com/sarahmib/CS428/blob/main/Gantt%20chart.pdf)
 
+## Architecture
+The diagram with the key can be viewed at the link below:
+
+![Arch Diagram](https://github.com/ttan421/CS-428/blob/main/Arc%20Diagram.png)
+
+[Full Document with Key](https://docs.google.com/document/d/14Xbj6TLIXpCiqXpq18-HGbQlCKFN5ZvR1X_VsROrNrs/edit?usp=sharing)
+
 ## Status Report
 [9/28/2024](https://github.com/ttan421/CS-428/blob/main/CS428-weekly-status-report%20(1).xlsx) <br>
 [10/5/2024](https://github.com/ttan421/CS-428/blob/main/CS428-weekly-status-report_10-5.xlsx) <br>
