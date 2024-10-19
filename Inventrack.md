@@ -89,3 +89,4 @@ A Shopify app that empowers merchants with real-time inventory tracking and seam
 * [Status Report for Sep 21-27](https://docs.google.com/spreadsheets/d/1IBi9VifsXGuyQUnALF1kmmf2PUp4WmLsbyOgTIALTf0/edit?usp=sharing)
 * [Status Report for Sep 28-Oct 4](https://docs.google.com/spreadsheets/d/1JjdF_tz3UVFrmauHjZQ-DZGU5S2U2qaW4zQ9Honb7xw/edit?usp=sharing)
 * [Status Report for Oct 5-Oct 11](https://docs.google.com/spreadsheets/d/1wSO64IEQsDHYoRu12KXuXlI8k6MDHq1xfiNRXFTtees/edit?usp=sharing)
+* [Status Report for Oct 12-Oct 18](https://docs.google.com/spreadsheets/d/e/2PACX-1vTOl56mN0WTQyDw06nLQEwlA68YbNScUDK6tCVFOTvco4mXKMtAFrrs8GSUhat-pZjVXb6qtMyAYxDy/pubhtml#)
