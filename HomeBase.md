@@ -14,6 +14,7 @@ HomeBase is your ultimate trip planning companion, designed to take the stress o
 2. [Weekly Status Reports](https://github.com/cs428TAs/f2024/wiki/HomeBase-%E2%80%93%C2%A0Weekly-Status-Reports) 
 3. [Project Requirements](https://docs.google.com/document/d/1_HjEo3Z3yFUrl3GE6hv-anEqbfjdcJMvjwwWuv0-g6c/edit?usp=sharing)
 4. [PERT and Gantt Charts](https://byu-my.sharepoint.com/:w:/g/personal/amishac_byu_edu/Eb3oDMPIKUNGgmCdYny7-6YBAYlUv0SG6MGfYDL5oz_IYg?e=LGO9KA)
+5. [Architecture and Design](https://docs.google.com/document/d/1IEX3mrpJgk3teCSH12DAuYXqxNHaYw8IbRfDKlPKDk0/edit?usp=sharing)
 ## Design
 ### Design Doc
 [Design Doc](https://docs.google.com/document/d/1XVI9xbByIJJCWi6W0VKOSh84-gYG2PiKpzQCAvZBCf0/edit)
