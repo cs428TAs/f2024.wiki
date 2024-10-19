@@ -66,6 +66,9 @@ I love all the different forms of media. I'm constantly reading/listening to boo
 
 [Gantt Chart](https://docs.google.com/spreadsheets/d/1brJYRo7LqNpp4i4XPLeW_KZuEUTCsj5pdCGYPf_6yvU/edit?usp=sharing)
 
+### Design/Architecture Document
+[Design/Architecture Document](https://docs.google.com/document/d/1Dqtzfim6rEDYhJpGUq-642zRqFEoT0BKXyGHD-x0u9U/edit?usp=share_link)
+
 ### Status Reports
 [Shelf Status Report 09/28/2024](https://github.com/cs428TAs/f2024/blob/main/ShelfStatRe09_28_2024.png)
 
