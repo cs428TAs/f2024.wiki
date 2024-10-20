@@ -25,11 +25,16 @@ Have you ever seen a great recipe made by an Instagram, Facebook, or Pinterest c
 
 [Gantt Chart](https://github.com/user-attachments/files/17344863/Online.Gantt.20241011.pdf)
 
+[Architecture and Design](https://github.com/user-attachments/files/17448981/Architecture.and.Design.pdf)
+
+
 
 ## Status Reports
 [9/28 Status Report](https://github.com/user-attachments/files/17191933/Base.Status.report.xlsx)
 [10/5 Status Report](https://github.com/user-attachments/files/17268120/10-5.status.report.xlsx)
 [10-12 Status Report](https://github.com/user-attachments/files/17353031/10-12.xlsx)
+[10-19 Status Report](https://github.com/user-attachments/files/17448979/10-19.xlsx)
+
 
 
 ## Team Members
