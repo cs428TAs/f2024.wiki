@@ -25,8 +25,7 @@ Have you ever seen a great recipe made by an Instagram, Facebook, or Pinterest c
 
 [Gantt Chart](https://github.com/user-attachments/files/17344863/Online.Gantt.20241011.pdf)
 
-[Architecture and Design](https://github.com/user-attachments/files/17448981/Architecture.and.Design.pdf)
-
+[Architecture and Design](https://github.com/user-attachments/files/17463571/Architecture.and.Design.pdf)
 
 
 ## Status Reports
