@@ -6,6 +6,8 @@
   * [Project Requirements](#project-requirements)
   * [PERT Chart](#pert-chart)
   * [Gantt Chart](#gantt-chart)
+  * [Architecture & Design Documents](#architecture--design-document)
+  * [SQA & Test Plan](#sqa--test-plan-document)
 * [Status Reports](#status-reports)
 
 # Introduction
