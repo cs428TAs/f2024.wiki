@@ -64,6 +64,8 @@ Download here:[Gantt PDF](https://github.com/cs428TAs/f2024/blob/main/SDH%20gant
 ***Note**: These are all individual estimates that will be updated. The final 3 weeks have been set aside as test as well as marrying the components together. But since it didn't make sense to create a section for a single assignment I did not add it to the pert or Gant chart. If needed I will add it though.  
 ## Architect Document  
 [Architect Doc](https://docs.google.com/document/d/1R3vEKsP_GnCI6SV9rjFjADmf7av1Yxl8Z8UBPQfwHSw/edit?usp=sharing)  
+## Test Plan 
+[Test Plan](https://github.com/cs428TAs/f2024/blob/main/QAplan.docx)
 ## Weekly Reports 
 [Week 1 Report](https://github.com/cs428TAs/f2024/blob/main/FinalizedSDCWeek1.xlsx)  
 [Week 2 Report](https://github.com/cs428TAs/f2024/blob/main/FinalizedStatReportWeek2.xlsx)  
