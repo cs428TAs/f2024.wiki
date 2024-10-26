@@ -49,6 +49,9 @@ The diagram with the key can be viewed at the link below:
 
 [Full Document with Key](https://docs.google.com/document/d/14Xbj6TLIXpCiqXpq18-HGbQlCKFN5ZvR1X_VsROrNrs/edit?usp=sharing)
 
+## Test/SQA Plan
+[Link](https://docs.google.com/document/d/1YnO_mqSyP28wiRDHWpmew1X6P2PyFrryno4y8UTM1gg/edit?usp=sharing)
+
 ## Status Report
 [9/28/2024](https://github.com/ttan421/CS-428/blob/main/CS428-weekly-status-report%20(1).xlsx) <br>
 [10/5/2024](https://github.com/ttan421/CS-428/blob/main/CS428-weekly-status-report_10-5.xlsx) <br>
