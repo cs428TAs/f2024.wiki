@@ -45,6 +45,9 @@ KEY: Blue(frontend team), Green(combined team), Yellow(backend team)
 ![design](https://github.com/user-attachments/assets/66438450-0b71-4a41-8475-e2205a44dd0c)
 [Link](https://drive.google.com/file/d/1HmVeMD9Z74eg9h-s9DElS3EobUHOMEyt/view?usp=sharing)
 
+## Test/SQA
+[Link](https://docs.google.com/document/d/1-Ke1Irz5Mwq9ql125Mj3QkLzISAjlb-0DAlBzboOCLs/edit?usp=sharing)
+
 ## Status Reports
 [9/28/2024](https://docs.google.com/spreadsheets/d/1eeYv4QD56a0g7y5zKjMfYnvOFzELFDYB/edit?usp=sharing&ouid=111886133828194783929&rtpof=true&sd=true)
 
@@ -53,3 +56,5 @@ KEY: Blue(frontend team), Green(combined team), Yellow(backend team)
 [10/12/2024](https://docs.google.com/spreadsheets/d/1FMlemuQNaqevutVUOJSJiukiu-nLv4sd/edit?usp=sharing&ouid=111886133828194783929&rtpof=true&sd=true)
 
 [10/19/2024](https://docs.google.com/spreadsheets/d/1X3evGDTu7qrwADBr7JEFeul6BTguJ8kK/edit?usp=sharing&ouid=111886133828194783929&rtpof=true&sd=true)
+
+[10/26/2024](https://docs.google.com/spreadsheets/d/1PQ0fKuteW6V2soFkVVQzywfzP_MpGwQX/edit?usp=sharing&ouid=111886133828194783929&rtpof=true&sd=true)
