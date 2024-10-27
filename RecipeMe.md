@@ -27,12 +27,15 @@ Have you ever seen a great recipe made by an Instagram, Facebook, or Pinterest c
 
 [Architecture and Design](https://github.com/user-attachments/files/17463571/Architecture.and.Design.pdf)
 
+[SQA Document](https://github.com/user-attachments/files/17532829/SQA.Document.pdf)
+
 
 ## Status Reports
 [9/28 Status Report](https://github.com/user-attachments/files/17191933/Base.Status.report.xlsx)
 [10/5 Status Report](https://github.com/user-attachments/files/17268120/10-5.status.report.xlsx)
 [10-12 Status Report](https://github.com/user-attachments/files/17353031/10-12.xlsx)
 [10-19 Status Report](https://github.com/user-attachments/files/17448979/10-19.xlsx)
+[10-26 Status Report](https://github.com/user-attachments/files/17532830/10-26.xlsx)
 
 
 
