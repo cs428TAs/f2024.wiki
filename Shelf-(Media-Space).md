@@ -81,3 +81,5 @@ I love all the different forms of media. I'm constantly reading/listening to boo
 
 [10/19/2024](https://docs.google.com/spreadsheets/d/1MMDL0izDudzlKW7sG880IF7OekXlcbtw5Rapw0hMCiU/edit?usp=sharing)
 
+[10/26/2024](https://docs.google.com/spreadsheets/d/1me088LoPS4JeI-OKjw8f_l8literqu-XZ6Qid27kTic/edit?gid=81647270#gid=81647270)
+
