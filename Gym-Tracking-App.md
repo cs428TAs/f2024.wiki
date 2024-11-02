@@ -58,3 +58,5 @@ KEY: Blue(frontend team), Green(combined team), Yellow(backend team)
 [10/19/2024](https://docs.google.com/spreadsheets/d/1X3evGDTu7qrwADBr7JEFeul6BTguJ8kK/edit?usp=sharing&ouid=111886133828194783929&rtpof=true&sd=true)
 
 [10/26/2024](https://docs.google.com/spreadsheets/d/1PQ0fKuteW6V2soFkVVQzywfzP_MpGwQX/edit?usp=sharing&ouid=111886133828194783929&rtpof=true&sd=true)
+
+[11/2/2024](https://docs.google.com/spreadsheets/d/1UruSwdrzPb0EaCeDUtm8bZEsM4DCZSvW/edit?usp=sharing&ouid=111886133828194783929&rtpof=true&sd=true)
