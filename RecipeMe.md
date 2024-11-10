@@ -37,7 +37,7 @@ Have you ever seen a great recipe made by an Instagram, Facebook, or Pinterest c
 [10-19 Status Report](https://github.com/user-attachments/files/17448979/10-19.xlsx)
 [10-26 Status Report](https://github.com/user-attachments/files/17532830/10-26.xlsx)
 [11-2 Status Report](https://github.com/user-attachments/files/17612078/11-2.xlsx)
-
+[11-9 Status Report](https://github.com/user-attachments/files/17690346/11-9.xlsx)
 
 ## Team Members
 * Jack Sorensen
