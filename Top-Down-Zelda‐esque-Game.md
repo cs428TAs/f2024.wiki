@@ -59,4 +59,5 @@ The diagram with the key can be viewed at the link below:
 [10/19/2024](https://github.com/sarahmib/CS428/blob/main/CS428-weekly-status-report(10-19).xlsx) <br>
 [10/26/2024](https://github.com/sarahmib/CS428/blob/main/CS428-weekly-status-report(10-26).xlsx) <br>
 [11/02/2024](https://github.com/sarahmib/CS428/blob/main/CS428-weekly-status-report(11-02).xlsx) <br>
-[11/09/2024](https://github.com/sarahmib/CS428/blob/main/CS428-weekly-status-report(11-09).xlsx)
+[11/09/2024](https://github.com/sarahmib/CS428/blob/main/CS428-weekly-status-report(11-09).xlsx) <br>
+[11/16/2024](https://github.com/sarahmib/CS428/blob/main/CS428-weekly-status-report(11-16).xlsx)
