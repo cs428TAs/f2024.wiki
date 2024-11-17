@@ -74,3 +74,4 @@ Download here:[Gantt PDF](https://github.com/cs428TAs/f2024/blob/main/SDH%20gant
 [Week 5 Report](https://github.com/cs428TAs/f2024/blob/main/FinalizedStatReportWeek5.xlsx)  
 [Week 6 Report](https://github.com/cs428TAs/f2024/blob/main/FinalizedStatReportWeek6.xlsx)  
 [Week 7 Report](https://github.com/cs428TAs/f2024/blob/main/FinalizedStatReportWeek7.xlsx)  
+[Week 8 Report](https://github.com/cs428TAs/f2024/blob/main/FinalizedStatReportWeek8.xlsx)  
