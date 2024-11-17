@@ -97,4 +97,5 @@ A Shopify app that empowers merchants with real-time inventory tracking and seam
 * [Status Report for Oct 12-Oct 18](https://docs.google.com/spreadsheets/d/e/2PACX-1vTOl56mN0WTQyDw06nLQEwlA68YbNScUDK6tCVFOTvco4mXKMtAFrrs8GSUhat-pZjVXb6qtMyAYxDy/pubhtml#)
 * [Status Report for Oct 19-25](https://docs.google.com/spreadsheets/d/e/2PACX-1vRxCfpNHIwOrVzq_fUsdpxAV0d4oyLEc5MVf2E9nAVyE6_OGClKrJy2SkcpIicxAU0cJuIxo4EihRCh/pubhtml)
 * [Status Report for Oct 26-Nov 1](https://docs.google.com/spreadsheets/d/e/2PACX-1vRWBvRzx77yOc1QgvVh9ugvzkqNQ2ZagDzuUSyUWbQS16fB7g_nBknb8RiBx45WUChdsDRA7H4o3Hdw/pubhtml)
-* [Status Report for  Nov 2-Nov 8](https://docs.google.com/spreadsheets/d/e/2PACX-1vSctF52czwn9Dzdm_b_fbV5E0-Mt-oUfQmCc8XbAujtx9LyF-osRgKpILPCvf5hL8eWlxjrU6pCf72M/pubhtml)
+* [Status Report for Nov 2-Nov 8](https://docs.google.com/spreadsheets/d/e/2PACX-1vSctF52czwn9Dzdm_b_fbV5E0-Mt-oUfQmCc8XbAujtx9LyF-osRgKpILPCvf5hL8eWlxjrU6pCf72M/pubhtml)
+* [Status Report for Nov 9-15](https://docs.google.com/spreadsheets/d/e/2PACX-1vQy90-kFrKhOka2FWjjQuvPt2kLw6lvScl8lY8U7GJmD-SeSYJnwnuahKYMcRZyvyNs-IgEllVBvV2n/pubhtml)
