@@ -16,4 +16,4 @@
 
 [Status Report (11/23/24)](https://byu-my.sharepoint.com/:x:/g/personal/amishac_byu_edu/Edl52kdz4rBIsWkTg1fHQ_IBKyMR8F_y5cPMw_9xFIND8Q?e=RDNGGw)
 
-[Status Report (12/07/24)](https://byu-my.sharepoint.com/:x:/g/personal/amishac_byu_edu/Edl52kdz4rBIsWkTg1fHQ_IBKyMR8F_y5cPMw_9xFIND8Q?e=RDNGGw)
+[Status Report (12/07/24)](https://byu-my.sharepoint.com/:x:/g/personal/amishac_byu_edu/EZMR1nmlrYNOi5uwmPKQBSUBYRdM3ScbY2aqjkf_OmqjBw?e=nyLuBO)
